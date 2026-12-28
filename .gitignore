@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.bak
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.vscode/
+.idea/
+linkedin_assets/

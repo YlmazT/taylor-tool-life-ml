@@ -1,0 +1,9 @@
+tool,workpiece,n,C,n_min,n_max,f_ref,d_ref,source,note
+HSS,Çelik (AISI 1045 vb.),0.125,70.0,0.08,0.2,0.25,2.5,"Groover, Fundamentals of Modern Manufacturing, Tablo 23.2; Kalpakjian (n aralığı)","Modelde seçili; tipik genişletilmiş üsler a≈0.45–0.70, b≈0.10–0.30 (n>a>b genellemesi HSS'de hız duyarlılığı çok yüksek olduğu için ters sıralı olabilir)."
+HSS,Çelik dışı metaller (ör. dökme demir/alüminyum),0.125,120.0,0.08,0.2,0.25,2.5,"Groover, Fundamentals of Modern Manufacturing, Tablo 23.2; Kalpakjian (n aralığı)",Referans karşılaştırma satırı (çelik dışı).
+Karbür (Sementit),Çelik (AISI 1045 vb.),0.25,500.0,0.2,0.5,0.25,2.5,"Groover, Fundamentals of Modern Manufacturing, Tablo 23.2; Kalpakjian (n aralığı)","Modelde 'Karbür' olarak seçili; çelik tornalamada tipik a=0.40–0.60, b=0.10–0.20."
+Karbür (Sementit),Çelik dışı metaller,0.25,900.0,0.2,0.5,0.25,2.5,"Groover, Fundamentals of Modern Manufacturing, Tablo 23.2; Kalpakjian (n aralığı)",Referans karşılaştırma satırı (çelik dışı).
+Kaplamalı Karbür,Çelik,0.25,700.0,0.4,0.6,0.25,2.5,"Groover, Fundamentals of Modern Manufacturing, Tablo 23.2; Kalpakjian (n aralığı)",Referans satırı: TiN/TiC/Al2O3 kaplama yüksek kesme hızına izin verir.
+Sermet,Çelik,0.25,600.0,0.2,0.5,0.25,2.5,"Groover, Fundamentals of Modern Manufacturing, Tablo 23.2",Referans satırı: TiC/TiN esaslı sermet uçlar.
+Seramik (Al2O3),Çelik,0.6,3000.0,0.5,0.7,0.25,2.5,"Groover, Fundamentals of Modern Manufacturing, Tablo 23.2; Kalpakjian (n aralığı)","Modelde 'Seramik' olarak seçili; yüksek sıcaklık direnci, tipik a=0.25–0.50, b=0.05–0.20."
+Genişletilmiş Taylor Üsleri,Çelik (karbür tornalama genellemesi),0.25,500.0,0.2,0.5,0.25,2.5,Literatür genel özeti (ISO 3685 / tornalama deneyleri),"Genel aralık: karbürde a≈0.4–0.6, b≈0.1–0.2; kesme hızı etkisi > ilerleme > talaş derinliği."
